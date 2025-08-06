@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html land="en">
+<body>
+    <h1>JavaScript class static method</h1>
+    <p id="hello"></p>
+    <p id="hi"></p>
+    <p id="welcome"></p>
+    <script>
+        class Student{
+            constructor(name){
+                this.name=name;
+            }
+            static hello(){
+                return "HELLOOOO!!!";
+            }
+            static welcome(x){
+                return "WeLcOmE!!" + x.name
+            }
+            hi(){
+                return "Hi!!" + this.name;
+            }
+        }
+        myname=new Student ("Abdullah");
+        document.getElementById("hello").innerHTML=Student.hello();
+        document.getElementById("hi").innerHTML=myname.hi();
+        document.getElementById("welcome").innerHTML=Student.welcome(myname);
+    </script>
+</body>
+</html>
